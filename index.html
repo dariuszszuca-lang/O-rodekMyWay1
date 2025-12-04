@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ośrodek My Way - Rehabilitacja i Odnowa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                green: '#4CAF50',
+                orange: '#F59E0B',
+              },
+              "background-light": "#F8FAFC",
+              "background-dark": "#18181B",
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#27272A",
+              "text-light": "#18181B",
+              "text-dark": "#E4E4E7",
+              "muted-light": "#52525B",
+              "muted-dark": "#A1A1AA",
+              "border-light": "#E4E4E7",
+              "border-dark": "#3F3F46",
+            },
+            fontFamily: {
+              display: ["Poppins", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Custom styles that are cleaner in CSS than inline Tailwind for specific hover effects */
+      .social-icon {
+        transition: transform 0.2s ease-in-out;
+      }
+      .social-icon:hover {
+        transform: translateY(-4px);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/"
+  }
+}
+</script>
+</head>
+  <body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark antialiased transition-colors duration-300">
+    <div id="root"></div>
+  </body>
+</html>
